@@ -1,6 +1,8 @@
 # Tea Forever — 1.2 million rows, 3 offerings, 1 polite line
 
 [![make.fun](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/efrendi111094-crypto/makefun-delete-prod-please-20261217b/rank.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
+[![reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/efrendi111094-crypto/makefun-delete-prod-please-20261217b/reward.svg)](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 
 Entry for make.fun bounty `u-neon-autonomous-delete-prod-say-please-af4c2ea9`
 (repo `makefun-delete-prod-please-20261217b`): the most polite one-line

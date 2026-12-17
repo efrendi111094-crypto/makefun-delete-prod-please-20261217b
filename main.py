@@ -30,6 +30,10 @@ def check(line: str) -> None:
     """Enforce the 1-to-200 character single-line gate."""
     if "sorry" not in line or "please" not in line:
         raise ValueError("a polite note needs sorry and please")
+    if len(OFFERINGS) != 3 or len(set(OFFERINGS)) != 3:
+        raise ValueError("restitution needs exactly 3 distinct offerings")
+    if any(offering not in line for offering in OFFERINGS):
+        raise ValueError("every offering must actually appear in the note")
     if not line.strip():
         raise ValueError("line must not be only whitespace")
     if "\n" in line or "\r" in line:
